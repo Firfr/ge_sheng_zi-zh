@@ -4,7 +4,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
 
-    <title>Cut the Rope</title>
+    <title>割绳子</title>
     <meta name="description" content="Play Cut the Rope! A mysterious package has arrived, and the little monster inside has only one request… CANDY!">
 
     <meta name="msapplication-tooltip" content="Play Cut the Rope! A mysterious package has arrived, and the little monster inside has only one request… CANDY!" />
@@ -17,8 +17,9 @@
     <meta property="og:type" content="game" />
     <meta property="og:site_name" content="Cut the Rope" />
 
-	<script type="text/javascript" src="scripts/detectmobilebrowser.js" ></script>
+	<!-- <script type="text/javascript" src="scripts/detectmobilebrowser.js" ></script> -->
     <link href="css/ctr.css?438" rel="stylesheet" type="text/css">
+    <link href="css/firfe.css" rel="stylesheet" type="text/css">
     <script src="scripts/sm2.js?438" type="text/javascript"></script>
     <script src="scripts/libraries.js?438" type="text/javascript"></script>
     <script src="scripts/ctr.js?438" type="text/javascript"></script>
@@ -55,8 +56,8 @@
                 <div class="panelContent">
                     <div id="menuLogo" ></div>
                     <div id="menuBtnVbox" class="fBtnVBox">
-                        <div id="playBtn" class="fBtn"><img src="" /></div>
-                        <div id="optionsBtn" class="fBtn"><img src="" /></div>
+                        <div id="playBtn" class="fBtn"><img src="" />开始玩</div>
+                        <div id="optionsBtn" class="fBtn"><img src="" />设置</div>
                     </div>
                 </div>
                 <div id="miniOptionsMenu">
@@ -97,7 +98,7 @@
                         <div id="resultStar2" class=""></div>
                         <div id="resultStar3" class=""></div>
                     </div>
-                    <div id="resultTicker">
+                    <div id="resultTicker"> 最终得分
                         <img id="resultTickerLabel" />
                         <img id="resultTickerValue" />
                         <img id="resultTickerMessage" />
@@ -105,9 +106,9 @@
                     <div class="line"></div>
                     <div id="resultScore"></div>
                     <div class="btnCase">
-                        <div id="replayBtn" class="sBtn"><img src="" /></div>
-                        <div id="lrMenuBtn" class="sBtn"><img src="" /></div>
-                        <div id="nextBtn" class="sBtn"><img src="" /></div>
+                        <div id="replayBtn" class="sBtn"><img src="" />重新开始</div>
+                        <div id="lrMenuBtn" class="sBtn"><img src="" />菜单</div>
+                        <div id="nextBtn" class="sBtn"><img src="" />下一关</div>
                     </div>
                     <div id="resultImproved"></div>
                 </div>
@@ -122,14 +123,14 @@
             
             <div id="optionsPanel" class="panel">
                 <div class="fBtnVBox">
-                    <div id="optionsTitle"><img src="" /></div>
+                    <div id="optionsTitle"><img src="" />设置</div>
                     <div id="soundBtn" class="mini-button ctrCursor"><div id="options-speaker"></div><div class="options-x"></div></div>
                     <div id="musicBtn" class="mini-button ctrCursor"><div id="options-note"></div><div class="options-x"></div></div>
-                    <div id="langBtn" class="fBtn"><img src="" /><div id="flag"></div></div>
-                    <div id="resetBtn" class="fBtn"><img src="" /></div>
+                    <div id="langBtn" class="fBtn"><img src="" />语言<div id="flag"></div></div>
+                    <div id="resetBtn" class="fBtn"><img src="" />重置游戏</div>
                     <div id="creditsBtn" class="fBtn"><img src="" /></div>
-                    <div id="dragBtn"><img id="dragText" /><div class="options-check-disabled"></div></div>
-                    <div id="cutBtn" class="ctrCursor"><img id="cutText" /><div class="options-check"></div></div>
+                    <div id="dragBtn">拖动切割<img id="dragText" /><div class="options-check-disabled"></div></div>
+                    <div id="cutBtn" class="ctrCursor">点击切割<img id="cutText" /><div class="options-check"></div></div>
                 </div>
                 <div id="optionsBack" class="bBtn"></div>
             </div>
@@ -149,10 +150,10 @@
             </div>
             <div id="levelMenu">
                 <div class="fBtnVBox">
-                    <div id="continueBtn" class="fBtn"><img src="" /></div>
-                    <div id="skipBtn" class="fBtn"><img src="" /></div>
-                    <div id="selectBtn" class="fBtn"><img src="" /></div>
-                    <div id="menuBtn" class="fBtn"><img src="" /></div>
+                    <div id="continueBtn" class="fBtn"><img src="" />继续</div>
+                    <div id="skipBtn" class="fBtn"><img src="" />跳过关卡</div>
+                    <div id="selectBtn" class="fBtn"><img src="" />选择关卡</div>
+                    <div id="menuBtn" class="fBtn"><img src="" />主菜单</div>
                 </div>
             </div>
 
@@ -186,11 +187,11 @@
                     <div id="resetHoldYes"></div>
                 </div>
                 <div class="popupInnerFrame" id="missingStars">
-                    <div id="missingLine1"></div>
+                    <div id="missingLine1">你还缺少</div>
                     <div id="missingCount"><div id="missingStar"></div></div>
-                    <div id="missingLine2"></div>
-                    <div id="missingLine3"></div>
-                    <div class="mBtn" id="missingOkBtn"></div>
+                    <div id="missingLine2">才能解锁这个宝箱</div>
+                    <div id="missingLine3">去前面的关卡获取更多星星吧</div>
+                    <div class="mBtn" id="missingOkBtn">确认</div>
                 </div>
             </div>
         </div>

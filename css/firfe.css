@@ -1,0 +1,55 @@
+#lang {
+  text-align: center;
+}
+
+#playBtn,
+#optionsBtn,
+#langBtn,
+#resetBtn,
+#continueBtn,
+#skipBtn,
+#selectBtn,
+#menuBtn,
+#missingOkBtn,
+#resultTicker {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#optionsTitle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#optionsTitle>img {
+  margin: 0px;
+}
+
+#missingLine1,
+#missingLine2,
+#missingLine3 {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  height: 63px;
+}
+
+#missingLine1>img,
+#missingLine2>img,
+#missingLine3>img {
+  position: absolute;
+}
+
+#missingOkBtn {
+  margin: auto;
+}
+
+#replayBtn,
+#lrMenuBtn,
+#nextBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
